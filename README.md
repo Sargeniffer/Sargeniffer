@@ -1,5 +1,4 @@
-- 👋 Hi, I’m @Sargeniffer
-- 👀 I’m interested in learning Java and the development process by working alongside experienced individuals
+Project Space
   
 
 <!---
