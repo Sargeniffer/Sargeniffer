@@ -1,0 +1,277 @@
+body, ul, li, h1, a {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+html {
+  background: radial-gradient(circle, rgba(196, 228, 16, 0.973) 0%, rgba(235, 183, 235, 0.886) 34%, rgb(245, 241, 244) 100%);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.btn {
+  font-size: 1.1em;
+  cursor: pointer;
+  padding: 15px 20px;
+  outline: none;
+  font-weight: 600;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.container1 {
+  display: flex;
+  justify-content: center;
+
+}
+
+.names {
+  font-size: 16pt;
+  text-align: center;
+  background-color: blueviolet;
+}
+
+.row div {
+  padding: 10px;
+  border: 1px solid black;
+  height: 30px;
+  width: 30px;
+  float: left;
+}
+
+.row {
+  clear: both;
+}
+
+.home {
+  color: white;
+  border-radius: 2px;
+  text-decoration: none;
+  font-size: 30px;
+}
+
+.codeGallery {
+  color: white;
+  border-radius: 2px;
+  text-decoration: none;
+  font-size: 30px;
+}
+
+.contact {
+  color: white;
+  border-radius: 2px;
+  text-decoration: none;
+  font-size: 30px;
+}
+
+
+nav ul{
+  list-style-type: none;
+  display: flex;
+  justify-content: space-around;
+  background-color: #f079d4;
+  margin: 40px;
+  padding: 40px;
+  position: sticky;
+  border-radius: 50%;
+  border: 5px solid purple;
+  box-shadow: 2px 2px 2px 2px;
+}
+
+nav li {
+  width: 31%;
+  display: inline-block;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+nav li a:hover {
+  text-decoration: none;
+  background-color: rgb(203, 21, 152);
+}
+
+h1 {
+  color: rgb(176, 37, 155);
+  font-size: 50px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  text-align: center;
+}
+
+.logo {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(2 100px);
+  grid-template-rows: 1;
+}
+
+.container2 {
+  display: grid;
+  grid-template-columns: repeat(3 100px);
+  grid-template-rows: 3;
+ /*need to work out the grid gap property properly*/
+  grid-column-gap: 20px;
+  grid-row-gap: 20px;
+}
+
+.code1 {
+  grid-column: 1;
+  grid-row: 1;
+  max-width: 90%;
+  max-height: 100%;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  object-fit: fill;
+  border-radius: 2%;
+}
+
+.code2 {
+  grid-column: 2;
+  grid-row: 1;
+  max-width: 90%;
+  max-height: 100%;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 2%;
+}
+
+.code3 {
+  grid-column: 3;
+  grid-row: 1;
+  max-width: 90%;
+  max-height: 100%;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 2%;
+}
+
+.code4 {
+  grid-column: 1;
+  grid-row: 2;
+  max-width: 90%;
+  max-height: 100%;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 2%;
+}
+
+.code5 {
+  grid-column: 2;
+  grid-row: 2;
+  max-width: 90%;
+  max-height: 100%;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 2%;
+}
+
+.code6 {
+  grid-column: 3;
+  grid-row: 2;
+  max-width: 70%;
+  max-height: 100%;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 2%;
+}
+
+.photoMe {
+  grid-column: 1;
+  max-width: 80%;
+  margin-left: 150px;
+  margin-right: 150px;
+  margin-top: 80px;
+  margin-bottom: 20px;
+  border-radius: 10%;
+  border: 5px solid purple;
+  box-shadow: 4px 4px 4px rgb(76, 76, 76);
+}
+
+.aboutMe {
+  grid-column: 2;
+  max-width: 100%;
+  margin-left: 150px;
+  margin-right: 150px;
+  margin-top: 80px;
+  margin-bottom: 20px;
+  border-radius: 10%;
+  border: 5px solid purple;
+  box-shadow: 4px 4px 4px rgb(76, 76, 76);
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.contactForm {
+  border-radius: 5px;
+  padding: 20px;
+}
+
+input[type=text], select, textarea {
+  width: 100%; 
+  padding: 12px; 
+  border: 1px solid #f306f7;
+  border-radius: 4px; 
+  box-sizing: border-box; /* Make sure that padding and width stays in place */
+  margin-top: 6px; 
+  margin-bottom: 16px;
+  resize: vertical;
+}
+
+input[type=email], select, textarea {
+  width: 100%; 
+  padding: 12px; 
+  border: 1px solid #f306f7;
+  border-radius: 4px; 
+  box-sizing: border-box; /* Make sure that padding and width stays in place */
+  margin-top: 6px; 
+  margin-bottom: 16px;
+  resize: vertical;
+}
+
+input[type=submit] {
+  background-color: #fa0cd6;
+  color: rgb(18, 19, 19);
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #46d7f4;
+}
+
+ion-icon {
+  font-size: 100px;
+  color: #fa0cd6;
+  display:table-cell;
+  vertical-align: middle;
+}
+
+.social {
+  width: 100dvw;
+  height: 100dvh;
+  
+}

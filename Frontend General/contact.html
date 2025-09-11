@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="main.css"> 
+    <link rel="stylesheet" href="dark.css" id="theme-css">
+    
+    
+    <ul>
+        <li> <img src="images/newLogo.png" alt="rabbit" class="logo"></li>
+    </ul>
+</head>
+
+<header>
+  <h1>
+    Jennie Sargent
+  </h1>
+</header>
+<h1>
+    Welcome to my Portfolio
+</h1>
+    <nav class="mainNav">
+        <ul>
+          <li> <a href="home.html" alt="home" class="home">Home</a></li> 
+          <li> <a href="codeGallery.html" alt="codeGallery" class="codeGallery">Code Gallery</a></li>
+          <li> <a href="contact.html" alt="contact" class="contact">Contact</a></li> 
+        </ul>
+    </nav>
+<body>
+    <form class="contactForm">
+    <label for="firstName ">First Name:</label>
+        <input type="text" id="firstName" placeholder=" enter first name here....."><br>
+    <label for="email ">Enter E-mail Address:</label>
+        <input type="email" id="email" placeholder="enter email here....."><br>
+    <label for="country">Country</label>
+        <select name="country" id="country">
+            <option value="uk">UK</option>
+            <option value="ni">NI</option>
+            <option value="wales">Wales</option>
+            <option value="scotland">Scotland</option>
+        </select>
+    <label for="message">Enter Message:</label>
+        <textarea name="message" id="message" placeholder="enter message here....." style="height: 200px;"></textarea>
+        <input type="submit" value="submit">
+    </form>
+    
+
+
+    <div class ="container">
+        <div class="item-1"></div>
+        <div class="item-2"></div>
+        <div class="item-3"></div>
+    </div>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="portfolio.js"></script>
+</body>
+
+<footer>
+    <ion-icon name="logo-instagram"></ion-icon>
+    <ion-icon name="logo-facebook"></ion-icon>
+    <ion-icon name="logo-github"></ion-icon>
+</footer>
+
+</html>

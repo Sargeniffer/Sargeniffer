@@ -1,0 +1,55 @@
+html {
+    background: rgb(42, 42, 42);
+    color: white;
+}
+
+.names {
+    background-color: black;
+}
+
+.home .codegallery .contact {
+    color: white;
+}
+
+nav ul {
+    background-color: black;
+    border-color: white;
+}
+
+nav li a:hover {
+    background-color: navy;
+}
+
+h1 {
+    color: white;
+}
+
+.photoMe {
+    border-color: white;
+}
+
+.aboutMe {
+    border-color: white;
+}
+
+input[type=text], select, textarea {
+    border-color: white;
+}
+
+input[type=email], select, textarea {
+    border-color: white;
+}
+
+input[type=submit], select, textarea {
+    border-color: white;
+    color: white;
+}
+
+input[type=submit]:hover {
+    background-color: black;
+    color: white;
+}
+
+ion-icon {
+    color: white;
+}

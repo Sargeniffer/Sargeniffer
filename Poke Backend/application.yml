@@ -1,0 +1,51 @@
+---
+micronaut:
+  server:
+    cors:
+      enabled: true
+      configurations:
+        ui:
+          allowed-origins:
+            - http://127.0.0.1:5500
+    router:
+      static-resources:
+      default:
+        enabled: true
+        mapping: /**
+        paths: classpath:static
+
+  application:
+    name: productcatalogservice
+    static:
+      enabled: true
+      paths: []
+
+
+
+hibernate:
+  dialect: org.hibernate.dialect.Oracle12cDialect
+
+jpa:
+  default:
+    entity-scan: ‘com.pokemon.catalog.productcatalogservice.pokemon.catalog.entity’
+    properties:
+      hibernate:
+        show_sql: true
+        synonyms: true
+        hbm2ddl:
+          auto: 'validate'
+
+datasources:
+  default:
+    url: jdbc:oracle:thin:@//localhost:1521/xepdb1
+    username: SUMMIT
+    password: SummitP4ssw0rd
+    driverClassName: oracle.jdbc.OracleDriver
+
+    #initial-pool-size: 5
+    #min-pool-size: 5
+    #max-pool-size: 20
+    connection-check-timeout: 30000
+    validate-connection-on-checkout: true
+
+

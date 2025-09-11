@@ -1,0 +1,100 @@
+1,Charizard,Fire,Rare,120,20,/card-images/charizard.jpg
+2,Pokemon Center Lady,Supporter,Uncommon,0,1.2,/card-images/pokemoncenterlady.jpg
+3,Nessa,Supporter,Uncommon,0,1.5,/card-images/nessa.jpg
+4,Rose,Supporter,Uncommon,0,2,/card-images/rose.jpg
+5,Chip-Chip Ice Axe,Item,Uncommon,0,3.5,/card-images/chipchipiceaxe.jpg
+6,Energy Spinner,Item,Uncommon,0,2,/card-images/energyspinner.jpg
+7,Welder,Supporter,Uncommon,0,1.25,/card-images/welder.jpg
+8,Cara Liss,Supporter,Uncommon,0,1.25,/card-images/caraliss.jpg
+9,Turffield Stadium,Stadium,Uncommon,0,2.1,/card-images/turffieldstadium.jpg
+10,Samson Oak,Supporter,Uncommon,0,2,/card-images/samsonoak.jpg
+11,Rocky Helmet,Item,Uncommon,0,0.5,/card-images/rockyhelmet.jpg
+12,Giovanni's Exile,Supporter,Uncommon,0,1.3,/card-images/giovannisexile.jpg
+13,Ruffian,Supporter,Uncommon,0,2,/card-images/ruffian.jpg
+14,Zubat,Dark,Common,40,1,/card-images/zubat.jpg
+15,Golbat,Dark,Uncommon,70,5,/card-images/golbat.jpg
+16,Grimer,Dark,Common,80,1,/card-images/grimer.jpg
+17,Impidimp,Dark,Common,70,1,/card-images/impidimp.jpg
+18,Darkrai,Dark,Rare,130,5,/card-images/darkrai.jpg
+19,Brute Bonnet,Dark,Uncommon,120,5,/card-images/brutebonnet.jpg
+20,Carvanha,Dark,Common,60,1,/card-images/carvanha.jpg
+21,Croagunk,Dark,Common,70,1,/card-images/croagunk.jpg
+22,Poochyena,Dark,Common,70,1,/card-images/poochyena.jpg
+23,Krookodile,Dark,Rare,150,5,/card-images/krookodile.jpg
+24,Whirlipede,Dark,Common,100,1,/card-images/whirlipede.jpg
+25,Vullaby,Dark,Common,60,1,/card-images/vullaby.jpg
+26,Sneasel,Dark,Common,60,1,/card-images/sneasel.jpg
+27,Nickit,Dark,Common,70,1,/card-images/nickit.jpg
+28,Trubbish,Dark,Common,70,1,/card-images/trubbish.jpg
+29,Inkay,Dark,Common,50,1,/card-images/inkay.jpg
+30,Qwilfish,Dark,Common,80,1,/card-images/qwilfish.jpg
+31,Zorua,Dark,Common,70,1,/card-images/zorua.jpg
+32,Weezing,Dark,Uncommon,130,3,/card-images/weezing.jpg
+33,Basic Energy Dark,Dark,N/A,0,0.5,/card-images/basicenergydark.jpg
+34,Tinkatink,Psychic,Common,70,1,/card-images/tinkatink.jpg
+35,Purrloin,Dark,Common,60,1,/card-images/purrloin.jpg
+36,Doublade,Metal,Common,90,1,/card-images/doublade.jpg
+37,Oddish,Grass,Common,50,1,/card-images/oddish.jpg
+38,Poliwag,Water,Common,60,1,/card-images/poliwag.jpg
+39,Honedge,Metal,Common,60,1,/card-images/honedge.jpg
+40,Torkoal,Fire,Uncommon,110,1,/card-images/torkoal.jpg
+41,Lapras,Water,Rare,120,5,/card-images/lapras.jpg
+42,Ducklett,Water,Common,60,1,/card-images/ducklett.jpg
+43,Stunfisk,Metal,Uncommon,100,1,/card-images/stunfisk.jpg
+44,Talonflame,Fire,Rare,140,5,/card-images/talonflame.jpg
+45,Fletchinder,Fire,Uncommon,70,5,/card-images/fletchinder.jpg
+46,Simisear,Fire,Uncommon,100,1.25,/card-images/simisear.jpg
+47,Gliscor,Fighting,Uncommon,120,3,/card-images/gliscor.jpg
+48,Polteageist,Psychic,Uncommon,60,1,/card-images/polteageist.jpg
+49,Shiinotic,Psychic,Uncommon,110,4,/card-images/shiinotic.jpg
+50,Scovillain,Grass,Rare,110,5,/card-images/scovillain.jpg
+51,Toxtricity,Electric,Rare,140,5,/card-images/toxtricity.jpg
+52,Thundurus,Electric,Rare,110,5,/card-images/thundurus.jpg
+53,Clefable,Normal,Rare,70,5,/card-images/clefable.jpg
+54,Jolteon,Electric,Rare,70,5,/card-images/jolteon.jpg
+55,Nidorina,Grass,Uncommon,70,5,/card-images/nidorina.jpg
+56,Scyther,Grass,Rare,70,5,/card-images/scyther.jpg
+57,Goliospod,Water,Rare,130,5,/card-images/goliospod.jpg
+58,Butterfree,Grass,Uncommon,70,2.1,/card-images/butterfree.jpg
+59,Bellsprout,Grass,Common,40,1,/card-images/bellsprout.jpg
+60,Beedrill,Grass,Rare,80,5,/card-images/beedrill.jpg
+61,Jigglypuff,Normal,Common,60,1,/card-images/jigglypuff.jpg
+62,Dragonite,Normal,Promo,90,50,/card-images/dragonite.jpg
+63,Tauros,Normal,Uncommon,60,5,/card-images/tauros.jpg
+64,Goldeen,Water,Common,40,1,/card-images/goldeen.jpg
+65,Paras,Grass,Common,40,1,/card-images/paras.jpg
+66,Exeggcute,Grass,Common,50,1,/card-images/exeggcute.jpg
+67,Seaking,Water,Uncommon,70,1,/card-images/seaking.jpg
+68,Weepinbell,Grass,Uncommon,70,1,/card-images/weepinbell.jpg
+69,Pikachu,Electric,Common,50,1,/card-images/pikachu.jpg
+70,Nidoran,Grass,Common,60,1,/card-images/nidoran.jpg
+71,Sprigatito,Grass,Common,60,1,/card-images/sprigatito.jpg
+72,Fuecoco,Fire,Common,90,1,/card-images/fuecoco.jpg
+73,Quaxly,Water,Common,60,1,/card-images/quaxly.jpg
+74,Mimikyu,Psychic,Rare,70,5,/card-images/mimikyu.jpg
+75,Quaquaval,Water,Double Rare,320,10.5,/card-images/quaquaval.jpg
+76,Pawmot,Electric,Rare,140,5,/card-images/pawmot.jpg
+77,Hawlucha,Fighting,Illustration Rare,70,100,/card-images/hawlucha.jpg
+78,Revavroom,Metal,Special Illustration Rare,280,400,/card-images/revavroom.jpg
+79,Spidops,Grass,Ultra Rare,260,75,/card-images/spidops.jpg
+80,Espathra,Psychic,Common,130,1,/card-images/espathra.jpg
+81,Arcanine,Fire,Rare,80,5,/card-images/arcanine.jpg
+82,Dondozo,Water,Uncommon,160,1,/card-images/dondozo.jpg
+83,Miradon,Electric,Rare,120,5,/card-images/miradon.jpg
+84,Koraidon,Fighting,Double Rare,230,10.5,/card-images/koraidon.jpg
+85,Flaafy,Electric,Uncommon,90,1.25,/card-images/flaafy.jpg
+86,Ampharos,Electric,Rare,150,5,/card-images/ampharos.jpg
+87,Lucario,Fighting,Rare,110,5,/card-images/lucario.jpg
+88,Baxcalibur,Water,Rare,160,5,/card-images/baxcalibur.jpg
+89,Murkrow,Dark,Common,70,1,/card-images/murkrow.jpg
+90,Pelipper,Normal,Uncommon,120,3,/card-images/pelipper.jpg
+91,Smoliv,Grass,Common,50,1,/card-images/smoliv.jpg
+92,Growlithe,Fire,Common,80,1,/card-images/growlithe.jpg
+93,Varoom,Metal,Common,60,1,/card-images/varoom.jpg
+94,Palafin,Water,Uncommon,150,1,/card-images/palafin.jpg
+95,Cleffa,Psychic,Common,30,1,/card-images/cleffa.jpg
+96,Mawile,Psychic,Common,100,1,/card-images/mawile.jpg
+97,Pawmi,Electric,Common,50,1,/card-images/pawmi.jpg
+98,Wooper,Dark,Common,60,1,/card-images/wooper.jpg
+99,Houndstone,Psychic,Uncommon,140,3,/card-images/houndstone.jpg
+100,Eevee,Normal,Common,60,1,/card-images/eevee.jpg
